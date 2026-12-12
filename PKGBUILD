@@ -1,11 +1,11 @@
 # Maintainer: NotAProton <git@notaproton.me>
 
 pkgname=boxes-dev-bin
-pkgver=1.0.1148
+pkgver=1.0.1149
 pkgrel=1
-_debver=1.0.1148-374
-_deb_x86_64='pool/main/b/boxes-dev/boxes-dev_1.0.1148_amd64.deb'
-_deb_aarch64='pool/main/b/boxes-dev/boxes-dev_1.0.1148_arm64.deb'
+_debver=1.0.1149-375
+_deb_x86_64='pool/main/b/boxes-dev/boxes-dev_1.0.1149_amd64.deb'
+_deb_aarch64='pool/main/b/boxes-dev/boxes-dev_1.0.1149_arm64.deb'
 pkgdesc='Cloud dev environments for agentic coding (boxes.dev desktop app)'
 arch=('x86_64' 'aarch64')
 url='https://boxes.dev'
@@ -41,8 +41,8 @@ noextract=(
   "${pkgname}-${pkgver}-${pkgrel}-x86_64.deb"
   "${pkgname}-${pkgver}-${pkgrel}-aarch64.deb"
 )
-sha512sums_x86_64=('8de96548c36579c11c89459859283e79df4ac43f2d847bc85efe0b798bc6adc222f3b5d029e6545001e5cf1667c4a9e3f815193aeac843e71e9d4f41ba3f5582')
-sha512sums_aarch64=('3b11f0f5151d7045cf941964025b53f3ffc76039bdf9faf6d5518e1b864250fd7fe2d6be1a637faa685cd83cef175db79b6dc503b8fdaa81fe88c25a523c2fd4')
+sha512sums_x86_64=('a3eb2e22b049fc6114408378063a840695cbb0a39b5e7f53367654cbe4d962821066397f8ed206454656e4602f88f56811f71725475e83900603a42a8a3876c0')
+sha512sums_aarch64=('60830b1b7c662f3f2ea9ade570d915d2b542f159b060fc408d35cc4f53e5c07a3ee979271e0b1800d65e2a8806403fe51c226681e997e4f4da9e301671a7a1a7')
 
 prepare() {
   rm -rf "${srcdir}/deb-extract"
