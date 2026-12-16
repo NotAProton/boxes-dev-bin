@@ -1,6 +1,6 @@
 pkgbase = boxes-dev-bin
 	pkgdesc = Cloud dev environments for agentic coding (boxes.dev desktop app)
-	pkgver = 1.0.1151
+	pkgver = 1.0.1152
 	pkgrel = 1
 	url = https://boxes.dev
 	arch = x86_64
@@ -26,13 +26,13 @@ pkgbase = boxes-dev-bin
 	optdepends = org.freedesktop.secrets: store credentials in a system keyring
 	provides = boxes-dev
 	conflicts = boxes-dev
-	noextract = boxes-dev-bin-1.0.1151-1-x86_64.deb
-	noextract = boxes-dev-bin-1.0.1151-1-aarch64.deb
+	noextract = boxes-dev-bin-1.0.1152-1-x86_64.deb
+	noextract = boxes-dev-bin-1.0.1152-1-aarch64.deb
 	options = !strip
 	options = !debug
-	source_x86_64 = boxes-dev-bin-1.0.1151-1-x86_64.deb::https://deploy.boxes.dev/desktop/linux/apt/pool/main/b/boxes-dev/boxes-dev_1.0.1151_amd64.deb
-	sha512sums_x86_64 = e4d3c0fd7d4213c5802b7aeb2add4b9f786893f3cf4a66ba412dd1b3b3c848d5a9ff3d2858f8cd88f3eaff2da882da9be040dbb4011ad3954fd8b3e75466d710
-	source_aarch64 = boxes-dev-bin-1.0.1151-1-aarch64.deb::https://deploy.boxes.dev/desktop/linux/apt/pool/main/b/boxes-dev/boxes-dev_1.0.1151_arm64.deb
-	sha512sums_aarch64 = 3d93d1cf7811de055f7b185e7f57f11acc81232b265926f58281ed39d851e9705846cd226fc981c73d1476729126cd7758c77ff51a00d69e6414921b369133d1
+	source_x86_64 = boxes-dev-bin-1.0.1152-1-x86_64.deb::https://deploy.boxes.dev/desktop/linux/apt/pool/main/b/boxes-dev/boxes-dev_1.0.1152_amd64.deb
+	sha512sums_x86_64 = 86b4744eade38599b6c0a7407da665d62d3cbb8b925ac71ae3b40b9acca27f533c5f031880df045096b6443e328cbc751e5560f2ef28df0d54a89590982fb407
+	source_aarch64 = boxes-dev-bin-1.0.1152-1-aarch64.deb::https://deploy.boxes.dev/desktop/linux/apt/pool/main/b/boxes-dev/boxes-dev_1.0.1152_arm64.deb
+	sha512sums_aarch64 = 45cf4df87ebd655e750ae53abd64c73276977c4d94fc452158b44e06fdee27cd9a5a073e1d7f0d171e289bf8df7240f1736be9f606e7caa153cb8655e77493a0
 
 pkgname = boxes-dev-bin
